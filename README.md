@@ -1,0 +1,31 @@
+# Magical Tours on AWS
+
+A hands-on cloud project: deploying and operating a real website on AWS.
+
+The website itself lives in [Magical-Tours](https://github.com/Karirih/Magical-Tours),
+a multi-page HTML/CSS tourism website I built in Year 1 of my BSc Computing.
+This repository is the cloud side: how it is hosted, delivered, made
+interactive and monitored on AWS.
+
+## What I am building, step by step
+1. **Amazon S3** — static website hosting for the site files
+2. **Amazon CloudFront** — HTTPS and fast global delivery
+3. **Serverless contact form** — API Gateway + Lambda + DynamoDB,
+   so visitors can send enquiries that are stored safely
+4. **Amazon CloudWatch** — monitoring, logs and alerts,
+   like a real operations team
+5. **Documentation** — architecture diagram, deployment steps,
+   what broke and how I fixed it
+
+## Status
+- [ ] Step 1: S3 static hosting (in progress)
+- [ ] Step 2: CloudFront + HTTPS
+- [ ] Step 3: Serverless contact form
+- [ ] Step 4: CloudWatch monitoring and alerts
+- [ ] Architecture diagram and lessons learned
+
+## About me
+Final-year BSc Computing student (diploma in IT), based in
+Königs Wusterhausen near Berlin. Aspiring Cloud Engineer, AWS Associate
+certification in progress, CCNA in progress, German A2 working toward B1.
+Building cloud projects consistently and publishing them here.
