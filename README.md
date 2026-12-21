@@ -26,6 +26,6 @@ interactive and monitored on AWS.
 
 ## About me
 Final-year BSc Computing student (diploma in IT), based in
-Königs Wusterhausen near Berlin. Aspiring Cloud Engineer, AWS Associate
-certification in progress, CCNA in progress, German A2 working toward B1.
+Königs Wusterhausen near Berlin. Aspiring Cloud & AI Engineer, AWS Associate
+certification in progress, CCNA Certified, German A2 working toward B1.Fluent c2 English
 Building cloud projects consistently and publishing them here.
