@@ -18,7 +18,7 @@ interactive and monitored on AWS.
    what broke and how I fixed it
 
 ## Status
-- [ ] Step 1: S3 static hosting (in progress)
+- [x] Step 1: S3 static hosting — live at http://magical-tours-karirih.s3-website.eu-north-1.amazonaws.com (bucket `magical-tours-karirih`, Europe (Stockholm) eu-north-1, public-read bucket policy, index/error document `index.html`)
 - [ ] Step 2: CloudFront + HTTPS
 - [ ] Step 3: Serverless contact form
 - [ ] Step 4: CloudWatch monitoring and alerts
@@ -26,6 +26,6 @@ interactive and monitored on AWS.
 
 ## About me
 Final-year BSc Computing student (diploma in IT), based in
-Königs Wusterhausen near Berlin. Aspiring Cloud & AI Engineer, AWS Associate
-certification in progress, CCNA Certified, German A2 working toward B1.Fluent c2 English
+Königs Wusterhausen near Berlin. Aspiring Cloud Engineer, AWS Associate
+certification in progress, CCNA in progress, German A2 working toward B1.
 Building cloud projects consistently and publishing them here.
