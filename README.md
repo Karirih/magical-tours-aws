@@ -25,7 +25,6 @@ interactive and monitored on AWS.
 - [ ] Architecture diagram and lessons learned
 
 ## About me
-Final-year BSc Computing student (diploma in IT), based in
-Königs Wusterhausen near Berlin. Aspiring Cloud Engineer, AWS Associate
-certification in progress, CCNA in progress, German A2 working toward B1.
+Final-year BSc Computing student,Diploma in IT, based in
+Königs Wusterhausen near Berlin. Aspiring Cloud Engineer, AWS Certified Solutions Architect Associate in progress, CCNA certified, German A2 working toward B1.
 Building cloud projects consistently and publishing them here.
