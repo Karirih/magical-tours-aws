@@ -18,13 +18,14 @@ interactive and monitored on AWS.
    what broke and how I fixed it
 
 ## Status
-- [x] Step 1: S3 static hosting — live at http://magical-tours-karirih.s3-website.eu-north-1.amazonaws.com (bucket `magical-tours-karirih`, Europe (Stockholm) eu-north-1, public-read bucket policy, index/error document `index.html`)
-- [ ] Step 2: CloudFront + HTTPS
+- [x] Step 1: S3 hosting — bucket `magical-tours-karirih`, Europe (Stockholm) eu-north-1, 9 site files uploaded
+- [x] Step 2: CloudFront + HTTPS — live at https://d2fxyjw0eeejiq.cloudfront.net/ (default root object `index.html`, North America and Europe price class, no WAF). The S3 bucket is now private: Block Public Access is on, the old public-read policy was removed, static website hosting is disabled, and only my CloudFront distribution can read the bucket through Origin Access Control. I also set a zero-spend budget alert first, because protecting cost is part of cloud engineering.
 - [ ] Step 3: Serverless contact form
 - [ ] Step 4: CloudWatch monitoring and alerts
 - [ ] Architecture diagram and lessons learned
 
 ## About me
-Final-year BSc Computing student,Diploma in IT, based in
-Königs Wusterhausen near Berlin. Aspiring Cloud Engineer, AWS Certified Solutions Architect Associate in progress, CCNA certified, German A2 working toward B1.
+Final-year BSc Computing student (diploma in IT), based in
+Königs Wusterhausen near Berlin. Aspiring Cloud Engineer, AWS Associate
+certification in progress, CCNA in progress, German A2 working toward B1.
 Building cloud projects consistently and publishing them here.
