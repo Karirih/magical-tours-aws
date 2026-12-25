@@ -20,7 +20,7 @@ interactive and monitored on AWS.
 ## Status
 - [x] Step 1: S3 hosting — bucket `magical-tours-karirih`, Europe (Stockholm) eu-north-1, 9 site files uploaded
 - [x] Step 2: CloudFront + HTTPS — live at https://d2fxyjw0eeejiq.cloudfront.net/ (default root object `index.html`, North America and Europe price class, no WAF). The S3 bucket is now private: Block Public Access is on, the old public-read policy was removed, static website hosting is disabled, and only my CloudFront distribution can read the bucket through Origin Access Control. I also set a zero-spend budget alert first, because protecting cost is part of cloud engineering.
-- [ ] Step 3: Serverless contact form
+- [ ] Step 3: Serverless contact form — Part 1 done (25 Dec 2026): DynamoDB table `magical-tours-enquiries` (provisioned 5 read / 5 write, inside the always-free allowance, deletion protection on) and Python Lambda `magical-tours-contact` (code in `lambda_function.py`) with a least-privilege role that can only write to this one table. Proved with a test enquiry stored in DynamoDB. Part 2 next: API Gateway and connecting the contact page. I also enabled MFA on my AWS Builder ID.
 - [ ] Step 4: CloudWatch monitoring and alerts
 - [ ] Architecture diagram and lessons learned
 
